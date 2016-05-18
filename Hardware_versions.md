@@ -2,6 +2,8 @@
 There are a lot of ESP8266 module versions out there and this ESP8266 SDK will work with most of them
 as long as you have an FTDI module with RTS and DTR pins available.
 
+If you use the Donnaware FTDI dongle and ESP mainboard then you don't need to worry about any of this.
+
 ## ESP-01, Versions 1 and 2
 <img title="Version 1" src="https://github.com/esp8266/esp8266-wiki/blob/master/images/module_v1.jpg" height="200px">
 <img title="Version 2" src="https://github.com/esp8266/esp8266-wiki/blob/master/images/module_v2.png" height="200px">
