@@ -31,7 +31,7 @@ The main tooles are the codeditor which is like a mini-IDE (integrated developme
 the espflashy tool is a combination terminal program and ESP8266 flashing program.
 
 If you want to run on a linux machine or build it yourself, there are a lot of good reference, I would 
-recommend starting with the [ESO8266](http://www.esp8266.com) web site.
+recommend starting with the [ESP8266](http://www.esp8266.com) web site.
 
 
 ```
